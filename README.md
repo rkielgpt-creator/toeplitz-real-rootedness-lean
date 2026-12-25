@@ -12,7 +12,15 @@ The second witness is the coefficient sequence `(1,35,430,2090,3025,1331)` with 
 
 For each sequence, we prove the generating polynomial identity, total nonnegativity of its infinite upper triangular Toeplitz matrix (all finite ordered minors), the stated coefficient factorization and the existence of a nonreal zero. The coefficient definition uses the original normalized determinant expansion with multinomial weights. The two total-nonnegativity proofs use multiplication of the generating sequence by a nonnegative linear factor, proved by a determinant row-choice identity and induction. The cubic root argument uses complex algebraic closure and the sign of the discriminant. The quadratic root is explicit. No numerical root calculation or unproved symbolic certificate is used.
 
-The original eight statements formalize the published counterexamples. The expanded comparison includes Proposition 6.1: the diagonal-binomial members below six vanish, those from six through ten are nonzero and have strictly negative real zeros only, and eleven is the first failure in this family. The expanded proof also includes the arbitrary finite-sequence order-three degree reduction and exact normalization (Lemma 2.1), the parametric family identity and discriminant formulas, positivity and real-rootedness outcomes in Remark 5.2, and the Hurwitz-stability of both displayed examples. No assertion about order two follows.
+The 32 compared statements cover the following exact scope.
+
+- The two concrete inputs, generating polynomials, normalized coefficient factorizations, total nonnegativity, and nonreal complex roots as described above (eight declarations).
+- For the diagonal-binomial family, the coefficient polynomial is zero for natural indices 0 through 5. The exact factorizations for indices 6 through 10 are proved, and these nonzero polynomials have only strictly negative real roots. The index 11 polynomial has a nonreal root (eight declarations; Proposition 6.1).
+- For any integer parameter b, the input coefficients of (1+z)^2(1+bz)^3, the exact normalized order-three n=9 factorization, and its quadratic discriminant identity are proved. All three quadratic coefficients are positive when b>0, and the corresponding infinite Toeplitz matrix is totally nonnegative when b≥0. The discriminant is positive and the coefficient polynomial has only strictly negative real roots for integer 1≤b≤9; the discriminant is negative and the polynomial has a nonreal root for b in {10,11,12,15,20} (nine declarations; Remark 5.2). No all-parameter root classification is asserted.
+- Every complex root of each of the two concrete witness polynomials has strictly negative real part (two declarations).
+- For arbitrary real coefficient sequences, the formal power-series order-three determinant is exactly the shifted determinant of three derived series multiplied by −z^6. Its coefficients below degree 6 vanish, and with an affine polynomial argument its nth coefficient has polynomial degree at most n−6 for n≥6. The factorial-normalized coefficient at argument x−2 has the corresponding vanishing and degree bounds (five declarations; Lemma 2.1).
+
+No assertion about order two or universal Hurwitz stability follows.
 
 ## Reproduction
 

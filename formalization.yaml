@@ -2,16 +2,28 @@ version: v0.4
 project:
   name: "Exact counterexamples to higher-order Toeplitz real-rootedness"
   description: >-
-    A Lean formalization of the two principal order-three counterexamples in Ryan Kielhorn's
-    revised paper (Zenodo DOI 10.5281/zenodo.21908709). The input sequence is the row of
-    binomial coefficients of order eleven in the first example, and the six coefficients
-    of (1+z)^2(1+11z)^3 in the second. All ordered minors of each input's infinite upper
-    triangular Toeplitz matrix are nonnegative. The normalized coefficient polynomial is
-    computed directly from the three-row determinant and multinomial weights for n=11 and
-    n=9 respectively. Both factorizations and the existence of a nonreal complex zero are
-    proved exactly. This refutes Karp's higher-order real-rootedness conjecture at order
-    three. The general order-three degree reduction, the parametric family and both Hurwitz-stability observations are also formalized, as is Proposition 6.1 for the diagonal-binomial family only. No claim concerning order two or the universal neighboring Hurwitz-stability conjecture
-    is made.
+    This formalization treats the two published order-three counterexamples of Ryan Kielhorn
+    (Zenodo DOI 10.5281/zenodo.21908709). The concrete inputs are the coefficients of
+    (1+z)^11 and (1+z)^2(1+11z)^3. Every ordered finite minor of their infinite upper
+    triangular Toeplitz matrices is nonnegative. The normalized coefficient polynomials
+    at n=11 and n=9 respectively are computed by the three-row determinant and multinomial
+    weights, factored exactly, and proved to have nonreal complex zeros. Both nevertheless
+    have every complex root in the open left half-plane. For the diagonal-binomial family,
+    indices below six give zero, the exact factorizations at six through ten are nonzero
+    with strictly negative real roots, and index eleven has a nonreal root. For the
+    integer-parameter family (1+z)^2(1+bz)^3 at n=9, the exact factorization and quadratic
+    discriminant identities hold for every integer b; the quadratic coefficients are
+    positive for b>0 and the input Toeplitz matrix is totally nonnegative for b≥0.
+    Integer b from one through nine has positive discriminant and only strictly negative
+    real roots; b in {10,11,12,15,20} has negative discriminant and a nonreal root.
+    For any real coefficient sequence, the order-three formal power-series determinant
+    is exactly a determinant of shifted rising-factorial series multiplied by minus the
+    sixth power of the series variable. Its coefficients below order six vanish; for
+    a polynomial argument of degree at most one, its nth coefficient at n≥6 has degree
+    at most n−6. The corresponding factorial-normalized coefficients at argument x−2
+    satisfy the same vanishing and degree bounds. These 32 statements refute the
+    higher-order real-rootedness conjecture at order three, not order two or the universal
+    Hurwitz-stability conjecture.
   authors: ["Ryan Kielhorn"]
   responsible_maintainers: ["Ryan Kielhorn"]
   license: CC-BY-4.0
