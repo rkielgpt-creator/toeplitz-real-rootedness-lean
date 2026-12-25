@@ -1,0 +1,43 @@
+{
+  "challenge_module": "ToeplitzChallenge",
+  "solution_module": "ToeplitzComplete",
+  "theorem_names": [
+    "ToeplitzPalomar.input_main",
+    "ToeplitzPalomar.identity_main",
+    "ToeplitzPalomar.nonreal_main",
+    "ToeplitzPalomar.input_small",
+    "ToeplitzPalomar.identity_small",
+    "ToeplitzPalomar.nonreal_small",
+    "ToeplitzPalomar.input_main_pf",
+    "ToeplitzPalomar.input_small_pf",
+    "ToeplitzPalomar.diagonal_vanish",
+    "ToeplitzPalomar.diagonal_six",
+    "ToeplitzPalomar.diagonal_seven",
+    "ToeplitzPalomar.diagonal_eight",
+    "ToeplitzPalomar.diagonal_nine",
+    "ToeplitzPalomar.diagonal_ten",
+    "ToeplitzPalomar.diagonal_six_to_ten",
+    "ToeplitzPalomar.diagonal_eleven_nonreal",
+    "ToeplitzPalomar.parametric_generating",
+    "ToeplitzPalomar.parametric_factorization",
+    "ToeplitzPalomar.positive_ABC",
+    "ToeplitzPalomar.parametric_discriminant",
+    "ToeplitzPalomar.parametric_pf",
+    "ToeplitzPalomar.initial_parametric_discriminants",
+    "ToeplitzPalomar.failing_parametric_discriminants",
+    "ToeplitzPalomar.parametric_initial_real",
+    "ToeplitzPalomar.parametric_failure",
+    "ToeplitzPalomar.input_main_hurwitz",
+    "ToeplitzPalomar.input_small_hurwitz",
+    "ToeplitzReduction.F3_reduction",
+    "ToeplitzReduction.general_vanish",
+    "ToeplitzReduction.general_degree",
+    "ToeplitzReduction.normalized_vanish",
+    "ToeplitzReduction.normalized_degree"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

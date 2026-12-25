@@ -1,0 +1,158 @@
+version: v0.4
+project:
+  name: "Exact counterexamples to higher-order Toeplitz real-rootedness"
+  description: >-
+    A Lean formalization of the two principal order-three counterexamples in Ryan Kielhorn's
+    revised paper (Zenodo DOI 10.5281/zenodo.21908709). The input sequence is the row of
+    binomial coefficients of order eleven in the first example, and the six coefficients
+    of (1+z)^2(1+11z)^3 in the second. All ordered minors of each input's infinite upper
+    triangular Toeplitz matrix are nonnegative. The normalized coefficient polynomial is
+    computed directly from the three-row determinant and multinomial weights for n=11 and
+    n=9 respectively. Both factorizations and the existence of a nonreal complex zero are
+    proved exactly. This refutes Karp's higher-order real-rootedness conjecture at order
+    three. The general order-three degree reduction, the parametric family and both Hurwitz-stability observations are also formalized, as is Proposition 6.1 for the diagonal-binomial family only. No claim concerning order two or the universal neighboring Hurwitz-stability conjecture
+    is made.
+  authors: ["Ryan Kielhorn"]
+  responsible_maintainers: ["Ryan Kielhorn"]
+  license: CC-BY-4.0
+classification:
+  arxiv: [math.CA, math.CO]
+  msc2020: [15B05, 26C10, 05A10]
+sources:
+  - title: "An Exact Binomial Counterexample to a Higher-Order Toeplitz Real-Rootedness Conjecture"
+    authors: ["Ryan Kielhorn"]
+    type: paper
+    relationship: formalizes
+    id: "https://doi.org/10.5281/zenodo.21908709"
+    note: "Revised release, 12 August 2026. The two exact counterexamples, Lemma 2.1, Remark 5.2 and Proposition 6.1."
+  - title: "Positivity of Toeplitz determinants formed by rising factorial series and properties of related polynomials"
+    authors: ["Dmitry B. Karp"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1007/s10958-013-1438-y"
+    note: "Conjecture 6; Russian original 2012, English translation 2013."
+  - title: "Open problems on polynomials, their zero distribution and related questions: 2023"
+    authors: ["Liudmyla Kryvonos"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.48550/arXiv.2312.07754"
+    note: "Conjecture 2 restates the higher-order assertion."
+  - title: "On the generating functions of totally positive sequences. I"
+    authors: ["Michael Aissen", "I. J. Schoenberg", "A. M. Whitney"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1007/BF02786970"
+    note: "Characterization cited in the paper; this formalization directly proves the two input total-nonnegativity claims without invoking the characterization."
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  scope: "Exact generating polynomials, all Toeplitz minors nonnegative, normalized order-three factorizations and nonreal zero witnesses for both published examples, exact general order-three degree reduction, the parametric family, Hurwitz stability of both examples, and the first nonzero diagonal-binomial failure at eleven."
+  main_results:
+    - declaration: "ToeplitzPalomar.input_main"
+      file: "ToeplitzSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.identity_main"
+      file: "ToeplitzSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.nonreal_main"
+      file: "ToeplitzSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.input_small"
+      file: "ToeplitzSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.identity_small"
+      file: "ToeplitzSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.nonreal_small"
+      file: "ToeplitzSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.input_main_pf"
+      file: "ToeplitzSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.input_small_pf"
+      file: "ToeplitzSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.diagonal_vanish"
+      file: "ToeplitzDiagonal.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.diagonal_six"
+      file: "ToeplitzDiagonal.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.diagonal_seven"
+      file: "ToeplitzDiagonal.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.diagonal_eight"
+      file: "ToeplitzDiagonal.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.diagonal_nine"
+      file: "ToeplitzDiagonal.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.diagonal_ten"
+      file: "ToeplitzDiagonal.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.diagonal_six_to_ten"
+      file: "ToeplitzDiagonal.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.diagonal_eleven_nonreal"
+      file: "ToeplitzDiagonal.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.parametric_generating"
+      file: "ToeplitzFamily.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.parametric_factorization"
+      file: "ToeplitzFamily.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.positive_ABC"
+      file: "ToeplitzFamily.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.parametric_discriminant"
+      file: "ToeplitzFamily.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.parametric_pf"
+      file: "ToeplitzFamily.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.initial_parametric_discriminants"
+      file: "ToeplitzFamily.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.failing_parametric_discriminants"
+      file: "ToeplitzFamily.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.parametric_initial_real"
+      file: "ToeplitzFamily.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.parametric_failure"
+      file: "ToeplitzFamily.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.input_main_hurwitz"
+      file: "ToeplitzHurwitz.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.input_small_hurwitz"
+      file: "ToeplitzHurwitz.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzReduction.F3_reduction"
+      file: "ToeplitzReduction.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzReduction.general_vanish"
+      file: "ToeplitzReduction.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzReduction.general_degree"
+      file: "ToeplitzReduction.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzReduction.normalized_vanish"
+      file: "ToeplitzReduction.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzReduction.normalized_degree"
+      file: "ToeplitzReduction.lean"
+      comparator_config: "comparator.json"
+fidelity:
+  divergences: "The principal witnesses, normalized determinant coefficient, order-three degree reduction, diagonal binomial family, parameterized family and Hurwitz-stability statements are retained. A direct Toeplitz-minor proof replaces the cited sequence characterization for these inputs. The interpolation and coefficient tables are consequences of exact polynomial identities and not separately selected targets."
+automation:
+  methods:
+    - method: agent
+      tool_setup: "The published paper discloses substantial Claude and OpenAI GPT assistance with exploration, proof development, exact symbolic checking, adversarial review and writing, with Ryan Kielhorn accepting responsibility for the manuscript."
+    - method: agent
+      tool_setup: "ChatGPT Dot (underlying model not exposed) prepared the new Lean formalization of the published exact witnesses and direct total-nonnegativity proofs."
+review:
+  status: agent-reviewed
+  notes: "The final local Lean build completed 7,195 jobs. Independently compiled 32-target exports passed the comparator statement and axiom phase. The earlier 16-target exact solution export passed Lean, NanoDa and con-ron verified replay. Final independent Lean, NanoDa and con-ron verified-mode replay all passed; con-ron accepted 48,024 declarations. Official Palomar verification is separate. No human referee endorsement is claimed."
