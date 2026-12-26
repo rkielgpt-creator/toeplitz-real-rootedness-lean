@@ -7,7 +7,8 @@ project:
     (1+z)^11 and (1+z)^2(1+11z)^3. Every ordered finite minor of their infinite upper
     triangular Toeplitz matrices is nonnegative. The normalized coefficient polynomials
     at n=11 and n=9 respectively are computed by the three-row determinant and multinomial
-    weights, factored exactly, and proved to have nonreal complex zeros. Both nevertheless
+    weights, factored exactly, and proved to have exactly two nonreal complex zeros,
+    one simple conjugate pair for each polynomial. Both nevertheless
     have every complex root in the open left half-plane. For the diagonal-binomial family,
     indices below six give zero, the exact factorizations at six through ten are nonzero
     with strictly negative real roots, and index eleven has a nonreal root. For the
@@ -21,7 +22,10 @@ project:
     sixth power of the series variable. Its coefficients below order six vanish; for
     a polynomial argument of degree at most one, its nth coefficient at n≥6 has degree
     at most n−6. The corresponding factorial-normalized coefficients at argument x−2
-    satisfy the same vanishing and degree bounds. These 32 statements refute the
+    satisfy the same vanishing and degree bounds. For every integer coefficient sequence
+    and every natural index, the factorial-normalized determinant coefficient in the
+    formal series equals the integer multinomial expansion mapped into real polynomials.
+    These 35 statements refute the
     higher-order real-rootedness conjecture at order three, not order two or the universal
     Hurwitz-stability conjecture.
   authors: ["Ryan Kielhorn"]
@@ -59,7 +63,7 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]
-  scope: "Exact generating polynomials, all Toeplitz minors nonnegative, normalized order-three factorizations and nonreal zero witnesses for both published examples, exact general order-three degree reduction, the parametric family, Hurwitz stability of both examples, and the first nonzero diagonal-binomial failure at eleven."
+  scope: "Exact generating polynomials, all Toeplitz minors nonnegative, normalized order-three factorizations and exact simple nonreal conjugate pairs for both published examples, coefficient-normalization equivalence, exact general order-three degree reduction, the parametric family, Hurwitz stability of both examples, and the first nonzero diagonal-binomial failure at eleven."
   main_results:
     - declaration: "ToeplitzPalomar.input_main"
       file: "ToeplitzSolution.lean"
@@ -157,6 +161,15 @@ status:
     - declaration: "ToeplitzReduction.normalized_degree"
       file: "ToeplitzReduction.lean"
       comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.main_exact_nonreal_pair"
+      file: "ToeplitzComplete.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzPalomar.small_exact_nonreal_pair"
+      file: "ToeplitzComplete.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ToeplitzReduction.normalizedCoefficient_eq_integer_expansion"
+      file: "ToeplitzComplete.lean"
+      comparator_config: "comparator.json"
 fidelity:
   divergences: "The principal witnesses, normalized determinant coefficient, order-three degree reduction, diagonal binomial family, parameterized family and Hurwitz-stability statements are retained. A direct Toeplitz-minor proof replaces the cited sequence characterization for these inputs. The interpolation and coefficient tables are consequences of exact polynomial identities and not separately selected targets."
 automation:
@@ -167,4 +180,4 @@ automation:
       tool_setup: "ChatGPT Dot (underlying model not exposed) prepared the new Lean formalization of the published exact witnesses and direct total-nonnegativity proofs."
 review:
   status: agent-reviewed
-  notes: "The final local Lean build completed 7,195 jobs. Independently compiled 32-target exports passed the comparator statement and axiom phase. The earlier 16-target exact solution export passed Lean, NanoDa and con-ron verified replay. Final independent Lean, NanoDa and con-ron verified-mode replay all passed; con-ron accepted 48,024 declarations. Official Palomar verification is separate. No human referee endorsement is claimed."
+  notes: "The original 32-target package completed 7,195 local build jobs and its independently compiled exports passed statement, axiom and three stock-kernel checks. Its initial Palomar submission passed mechanical verification. The complete revised Solution and standalone Challenge compiled, all 35 Solution declarations passed the independent standard-axiom audit, and the local definitional comparison verified all 26 definition bodies and 35 theorem types. The full revised comparison requires its own official preflight and review. No human referee endorsement is claimed."

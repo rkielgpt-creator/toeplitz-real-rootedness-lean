@@ -1,0 +1,73 @@
+===== ToeplitzDiagonal =====
+
+real	0m48.256s
+user	1m53.163s
+sys	0m10.662s
+
+===== ToeplitzFamily =====
+ToeplitzFamily.lean:21:2: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ToeplitzFamily.lean:22:6: warning: Unused tactic linter: `simp only [Polynomial.C_add, Polynomial.C_mul, Polynomial.C_pow,
+    Polynomial.C_ofNat]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ToeplitzFamily.lean:29:6: warning: Unused tactic linter: `simp only [Polynomial.C_add, Polynomial.C_mul, Polynomial.C_pow,
+    Polynomial.C_ofNat]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+real	0m29.518s
+user	0m27.390s
+sys	0m2.581s
+
+===== ToeplitzHurwitz =====
+ToeplitzHurwitz.lean:29:17: warning: This simp argument is unused:
+  pow_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pow_succ, Complex.mul_re, Complex.mul_im] at hre him
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+real	0m4.348s
+user	0m4.518s
+sys	0m0.704s
+
+===== ToeplitzComplete =====
+ToeplitzComplete.lean:176:84: warning: This simp argument is unused:
+  Polynomial.map_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ToeplitzPalomar.rising, rise_succ, ih, Polynomial.map_mul, Polynomial.map_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ToeplitzComplete.lean:183:37: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ToeplitzComplete.lean:183:41: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ToeplitzComplete.lean:183:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ToeplitzComplete.lean:193:29: warning: This simp argument is unused:
+  Int.cast_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mul_sum, ToeplitzPalomar.coefficient, Polynomial.map_sum, Polynomial.map_mul,
+    Polynomial.map_C, map_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ToeplitzComplete.lean:206:32: warning: This simp argument is unused:
+  Polynomial.C_1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.C_ofNat, hx0, hx1, hx2, hx3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+real	0m5.180s
+user	0m8.162s
+sys	0m0.784s
+

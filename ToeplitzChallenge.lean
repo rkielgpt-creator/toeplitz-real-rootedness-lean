@@ -169,6 +169,22 @@ theorem input_main_hurwitz : Hurwitz (coefficient mainInput 11) := by
 theorem input_small_hurwitz : Hurwitz (coefficient smallInput 9) := by
   sorry
 
+/-- All nonreal roots of the actual polynomial, counted with their multiplicities. -/
+noncomputable def nonrealRootMultiset (p : ℤ[X]) : Multiset ℂ := by
+  classical
+  exact ((p.map (Int.castRingHom ℂ)).roots).filter (fun z=>z.im≠0)
+
+/-- The binomial witness has exactly one nonreal conjugate pair, each simple. -/
+theorem main_exact_nonreal_pair : ∃ z : ℂ, z.im≠0 ∧
+    nonrealRootMultiset (coefficient mainInput 11)=z ::ₘ {starRingEnd ℂ z} := by
+  sorry
+
+/-- The smaller witness has exactly one nonreal conjugate pair, each simple. -/
+theorem small_exact_nonreal_pair : ∃ z : ℂ, z.im≠0 ∧
+    nonrealRootMultiset (coefficient smallInput 9)=z ::ₘ {starRingEnd ℂ z} := by
+  sorry
+
+
 end
 end ToeplitzPalomar
 
@@ -215,6 +231,20 @@ theorem normalized_vanish (f : ℕ→ℝ) (n : ℕ) (hn : n<6) :
 
 theorem normalized_degree (f : ℕ→ℝ) (n : ℕ) (hn : 6≤n) :
     (normalizedCoefficient f n).natDegree≤n-6 := by
+  sorry
+
+end
+end ToeplitzReduction
+
+namespace ToeplitzReduction
+open Polynomial Finset Matrix
+noncomputable section
+
+/-- Literal equivalence of the determinant coefficient in equation (2) and
+the multinomial determinant expansion in equation (3). -/
+theorem normalizedCoefficient_eq_integer_expansion (f : ℕ→ℤ) (n : ℕ) :
+    normalizedCoefficient (fun k=>(f k:ℝ)) n =
+      (ToeplitzPalomar.coefficient f n).map (Int.castRingHom ℝ) := by
   sorry
 
 end

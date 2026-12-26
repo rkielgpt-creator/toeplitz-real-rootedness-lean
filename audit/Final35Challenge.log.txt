@@ -1,0 +1,39 @@
+ToeplitzChallenge.lean:57:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:60:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:64:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:67:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:70:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:74:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:80:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:83:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:88:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:91:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:94:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:97:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:100:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:103:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:109:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:113:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:129:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:133:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:138:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:141:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:144:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:147:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:150:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:154:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:158:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:166:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:169:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:178:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:183:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:211:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:217:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:221:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:228:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:232:8: warning: declaration uses `sorry`
+ToeplitzChallenge.lean:245:8: warning: declaration uses `sorry`
+
+real	0m3.891s
+user	0m3.663s
+sys	0m0.724s

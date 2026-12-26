@@ -1,0 +1,74 @@
+ExactToeplitzTypeComparator.lean:58:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:61:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:65:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:68:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:71:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:75:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:81:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:84:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:89:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:92:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:95:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:98:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:101:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:104:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:110:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:114:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:130:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:134:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:139:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:142:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:145:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:148:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:151:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:155:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:159:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:167:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:170:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:179:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:184:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:212:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:218:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:222:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:229:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:233:8: warning: declaration uses `sorry`
+ExactToeplitzTypeComparator.lean:246:8: warning: declaration uses `sorry`
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.input_main
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.identity_main
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.nonreal_main
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.input_small
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.identity_small
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.nonreal_small
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.input_main_pf
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.input_small_pf
+ExactToeplitzTypeComparator.lean:304:0: error: TYPE MISMATCH: ToeplitzPalomar.diagonal_vanish
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.diagonal_six
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.diagonal_seven
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.diagonal_eight
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.diagonal_nine
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.diagonal_ten
+ExactToeplitzTypeComparator.lean:340:0: error: TYPE MISMATCH: ToeplitzPalomar.diagonal_six_to_ten
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.diagonal_eleven_nonreal
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.parametric_generating
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.parametric_factorization
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.positive_ABC
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.parametric_discriminant
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.parametric_pf
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.initial_parametric_discriminants
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.failing_parametric_discriminants
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.parametric_initial_real
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.parametric_failure
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.input_main_hurwitz
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.input_small_hurwitz
+DEFINITIONAL TYPE MATCH: ToeplitzReduction.F3_reduction
+DEFINITIONAL TYPE MATCH: ToeplitzReduction.general_vanish
+DEFINITIONAL TYPE MATCH: ToeplitzReduction.general_degree
+DEFINITIONAL TYPE MATCH: ToeplitzReduction.normalized_vanish
+DEFINITIONAL TYPE MATCH: ToeplitzReduction.normalized_degree
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.main_exact_nonreal_pair
+DEFINITIONAL TYPE MATCH: ToeplitzPalomar.small_exact_nonreal_pair
+ExactToeplitzTypeComparator.lean:460:0: error: TYPE MISMATCH: ToeplitzReduction.normalizedCoefficient_eq_integer_expansion
+
+real	2m7.161s
+user	2m4.648s
+sys	0m2.209s

@@ -33,7 +33,10 @@
     "ToeplitzReduction.general_vanish",
     "ToeplitzReduction.general_degree",
     "ToeplitzReduction.normalized_vanish",
-    "ToeplitzReduction.normalized_degree"
+    "ToeplitzReduction.normalized_degree",
+    "ToeplitzPalomar.main_exact_nonreal_pair",
+    "ToeplitzPalomar.small_exact_nonreal_pair",
+    "ToeplitzReduction.normalizedCoefficient_eq_integer_expansion"
   ],
   "permitted_axioms": [
     "propext",
